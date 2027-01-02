@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <i>Currently working on <a href="https://github.com/halitbarut/Tullab">Tullab</a>.</i>
+  <i>Currently working on <a href="https://github.com/halitbarut/Notarut">Notarut</a>.</i>
 </p>
 
 <br />
